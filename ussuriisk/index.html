@@ -743,14 +743,18 @@
       grid-template-columns: 1fr 1fr;
       gap: 8px;
     }
-    .works-grid-4 {
+    .works-ba-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
     }
-    @media (max-width: 820px) {
-      .works-grid-4 {
-        grid-template-columns: repeat(2, 1fr);
+    .works-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 600px) {
+      .works-grid-2 {
         gap: 10px;
       }
     }
@@ -1239,25 +1243,43 @@
           </div>
         </div>
 
-        <article class="work-featured-card">
-          <div class="work-pair">
-            <div class="work-photo-wrap" onclick="openLightbox('./images/mattress_before.jpg', 'Двуспальный матрас · До чистки')">
-              <img src="./images/mattress_before.jpg" alt="Матрас со сложными пятнами до чистки" loading="lazy" />
-              <span class="work-pill before">ДО</span>
+        <div class="works-ba-grid">
+          <article class="work-card">
+            <div class="work-pair">
+              <div class="work-photo-wrap" onclick="openLightbox('./images/mattress_before.jpg', 'Двуспальный матрас · До чистки')">
+                <img src="./images/mattress_before.jpg" alt="Матрас со сложными пятнами до чистки" loading="lazy" />
+                <span class="work-pill before">ДО</span>
+              </div>
+              <div class="work-photo-wrap" onclick="openLightbox('./images/mattress_after.jpg', 'Двуспальный матрас · После чистки')">
+                <img src="./images/mattress_after.jpg" alt="Белый чистый матрас после химчистки" loading="lazy" />
+                <span class="work-pill after">ПОСЛЕ</span>
+              </div>
             </div>
-            <div class="work-photo-wrap" onclick="openLightbox('./images/mattress_after.jpg', 'Двуспальный матрас · После чистки')">
-              <img src="./images/mattress_after.jpg" alt="Белый чистый матрас после химчистки" loading="lazy" />
-              <span class="work-pill after">ПОСЛЕ</span>
+            <div class="work-caption">
+              <strong>Двуспальный матрас</strong>
+              <span>Вывели желтые разводы безопасной сертифицированной химией без резкого запаха. Сверху на вкладке «Матрас» фото можно подвигать ползунком.</span>
             </div>
-          </div>
-          <div class="work-caption" style="gap: 8px;">
-            <span class="badge" style="align-self: flex-start;">До и после · 1 визит</span>
-            <strong style="font-size: 18px;">Двуспальный матрас</strong>
-            <span style="font-size: 13.5px;">Полностью вывели старые желтые разводы и следы пролитой жидкости безопасной сертифицированной химией без резкого запаха. Сверху в калькуляторе на вкладке «Матрас» это фото можно подвигать ползунком.</span>
-          </div>
-        </article>
+          </article>
 
-        <div class="works-grid-4">
+          <article class="work-card">
+            <div class="work-pair">
+              <div class="work-photo-wrap" onclick="openLightbox('./images/chair_before.jpg', 'Офисное кресло · До чистки')">
+                <img src="./images/chair_before.jpg" alt="Грязное офисное кресло до химчистки" loading="lazy" />
+                <span class="work-pill before">ДО</span>
+              </div>
+              <div class="work-photo-wrap" onclick="openLightbox('./images/chair_after.jpg', 'Офисное кресло · После чистки')">
+                <img src="./images/chair_after.jpg" alt="Чистое синее офисное кресло после химчистки" loading="lazy" />
+                <span class="work-pill after">ПОСЛЕ</span>
+              </div>
+            </div>
+            <div class="work-caption">
+              <strong>Офисное кресло</strong>
+              <span>Удаление засаленности и пятен с сиденья, подлокотников и всех труднодоступных участков.</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="works-grid-2">
           <article class="work-card">
             <div class="work-photo-wrap" onclick="openLightbox('./images/extractor_water.jpg', 'Вода в баке экстрактора после одного дивана')">
               <img src="./images/extractor_water.jpg" alt="Грязная вода в баке моющего пылесоса" loading="lazy" />
@@ -1270,35 +1292,13 @@
           </article>
 
           <article class="work-card">
-            <div class="work-photo-wrap" onclick="openLightbox('./images/sofa_blue_1.jpg', 'Синий велюровый диван после химчистки')">
-              <img src="./images/sofa_blue_1.jpg" alt="Чистый велюровый раскладной диван" loading="lazy" />
-              <span class="work-pill after">ПОСЛЕ</span>
-            </div>
-            <div class="work-caption">
-              <strong>Велюровый диван</strong>
-              <span>Восстановление ровного цвета и ворса без разводов и засаленности.</span>
-            </div>
-          </article>
-
-          <article class="work-card">
-            <div class="work-photo-wrap" onclick="openLightbox('./images/sofa_blue_2.jpg', 'Чистка всех секций и выкатного механизма')">
-              <img src="./images/sofa_blue_2.jpg" alt="Раскладной диван очищенный с внутренней стороны" loading="lazy" />
-              <span class="work-pill after">ПОСЛЕ</span>
-            </div>
-            <div class="work-caption">
-              <strong>Все секции и стыки</strong>
-              <span>Промываем спальное место, подлокотники и труднодоступные зоны.</span>
-            </div>
-          </article>
-
-          <article class="work-card">
             <div class="work-photo-wrap" onclick="openLightbox('./images/sofa_moscow.jpg', 'Раскладной диван с принтом после чистки')">
               <img src="./images/sofa_moscow.jpg" alt="Чистый раскладной диван с рисунком" loading="lazy" />
               <span class="work-pill after">ПОСЛЕ</span>
             </div>
             <div class="work-caption">
               <strong>Диван с принтом</strong>
-              <span>Освежение ткани, удаление пыли и пятен на спальном месте.</span>
+              <span>Освежение ткани, удаление пыли и пятен на спальном месте и стыках.</span>
             </div>
           </article>
         </div>
